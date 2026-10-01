@@ -192,6 +192,8 @@ Gib sie als kommagetrennten String aus.
 - Format: "KATEGORIE: X Bestellungen"
 - Verwende Collection Methods und String-Operationen
 
+### die Lösung ist in der Datei 'collection.dart'
+
 ## Abgabe
 
 Pushe deine Lösung in dieses Repository und warte auf Feedback im Feedback PR.
